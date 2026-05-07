@@ -1,0 +1,4 @@
+flask
+nltk
+rouge-score
+gunicorn
